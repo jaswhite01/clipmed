@@ -1,0 +1,15 @@
+rows 15249 | gold Medication 331 | seeds control 5, A 5
+
+gold positive (331 rows), majority vote
+  both predict Medication 226 | both predict not 83
+  control only predicts Medication 9 | A only predicts Medication 13
+  -> false negatives fixed by A: 13; true positives lost: 9
+
+gold negative (14918 rows), majority vote
+  both predict Medication 58 | both predict not 14815
+  control only predicts Medication 16 | A only predicts Medication 29
+  -> false positives removed by A: 16; false positives added: 29
+
+seed disagreement (rows where seeds within a condition disagree)
+  control 274 | A 294
+  of the majority-vote changes above, rows unstable in control or A: 67 of 67

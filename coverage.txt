@@ -1,0 +1,46 @@
+Name                                        Stmts   Miss  Cover   Missing
+-------------------------------------------------------------------------
+src/clipmed/__init__.py                         0      0   100%
+src/clipmed/__main__.py                         3      3     0%   1-5
+src/clipmed/cli.py                             15     15     0%   2-49
+src/clipmed/common/__init__.py                  0      0   100%
+src/clipmed/common/bootstrap.py                19      0   100%
+src/clipmed/common/io.py                       11      1    91%   18
+src/clipmed/common/labels.py                   10      0   100%
+src/clipmed/common/metrics.py                  20      0   100%
+src/clipmed/common/patterns.py                 12      0   100%
+src/clipmed/common/rowids.py                   25      0   100%
+src/clipmed/common/sampling.py                 10      0   100%
+src/clipmed/common/tokens.py                   30      2    93%   38-39
+src/clipmed/data/__init__.py                    0      0   100%
+src/clipmed/data/authors_env.py                14     14     0%   2-20
+src/clipmed/data/rows.py                      137     49    64%   126-129, 133-154, 158-166, 170-184
+src/clipmed/diagnostics/__init__.py             0      0   100%
+src/clipmed/diagnostics/row_stats.py           18      9    50%   21-29
+src/clipmed/diagnostics/rules.py               49     10    80%   57-66
+src/clipmed/diagnostics/threshold_cost.py      43      8    81%   57-64
+src/clipmed/labeling/__init__.py                0      0   100%
+src/clipmed/labeling/calib.py                  88     24    73%   97, 101-112, 116-126
+src/clipmed/labeling/sheet.py                 136     57    58%   70-74, 78-82, 100-116, 139-154, 159-165, 184-190
+src/clipmed/labeling/train_extra.py            72     39    46%   46-47, 51-55, 59-62, 67-81, 85-98
+src/clipmed/prediction/__init__.py              0      0   100%
+src/clipmed/prediction/predict.py             147     83    44%   23-27, 66-72, 78-84, 89-93, 121-123, 148-191, 196-219
+src/clipmed/report/__init__.py                  0      0   100%
+src/clipmed/report/results_table.py            83     15    82%   96, 106-119
+src/clipmed/scoring/__init__.py                 0      0   100%
+src/clipmed/scoring/etude_export.py            50      8    84%   63-71
+src/clipmed/scoring/follow_labels.py           77     64    17%   17-18, 23-30, 35-52, 57-78, 82-96
+src/clipmed/scoring/recount.py                 55     20    64%   12-15, 67-83
+src/clipmed/selection/__init__.py               0      0   100%
+src/clipmed/selection/bands.py                 44     16    64%   19-23, 50-60
+src/clipmed/selection/filter.py                44     14    68%   50-63
+src/clipmed/stats/__init__.py                   0      0   100%
+src/clipmed/stats/bootstrap.py                122     23    81%   38, 65-66, 155-167, 171-179
+src/clipmed/stats/changes.py                  101     30    70%   88, 116-134, 138-150
+src/clipmed/training/__init__.py                0      0   100%
+src/clipmed/training/convert.py                21     21     0%   2-27
+src/clipmed/training/labeler.py                15      0   100%
+src/clipmed/training/masked_model.py           12      4    67%   15-18
+src/clipmed/training/run.py                    28     28     0%   4-44
+-------------------------------------------------------------------------
+TOTAL                                        1511    557    63%

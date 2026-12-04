@@ -1,0 +1,11 @@
+DEBUG:  False <class 'bool'>
+notes sampled: 100 | blank token: None
+Loading tokenizer: wboag
+split time (s): 1.7
+rows/note  min 46  median 203  mean 249  max 878  (CLIP ~150)
+chars/note mean 9660 | raw blank runs/note mean 54.7
+rows total 24887 | with blank/token 21.1% | <=3 words 48.1% | >100 words 0.05% | max words 232
+short rows | bare blank / no letters-digits    5724  (47.9%)
+short rows | ends with colon                   2278  (19.0%)
+short rows | has a digit                       1307  (10.9%)
+short rows | other                             2653  (22.2%)

@@ -1,0 +1,15 @@
+doc_id,sent_index,sentence,labels
+9001,0,"['Discharge', 'Medications', ':']",[]
+9001,1,"['Hold', 'aspirin', 'and', 'avoid', 'NSAIDs', 'for', '2', 'weeks', '.']",['I-Medication-related followups']
+9001,2,"['Follow', 'up', 'with', 'Dr.', 'Smith', 'in', 'the', 'cardiology', 'clinic', 'in', '2', 'weeks', '.']",['I-Appointment-related followup']
+9001,3,"['Please', 'have', 'a', 'basic', 'metabolic', 'panel', 'drawn', 'on', 'Friday', '.']",['I-Lab-related followup']
+9001,4,"['Take', 'Lasix', '40', 'mg', 'daily', 'and', 'have', 'your', 'potassium', 'checked', 'next', 'week', '.']","['I-Lab-related followup', 'I-Medication-related followups']"
+9001,5,"['The', 'patient', 'was', 'afebrile', 'with', 'stable', 'vital', 'signs', '.']",[]
+9001,6,"['Repeat', 'chest', 'x-ray', 'in', '6', 'weeks', 'to', 'confirm', 'resolution', '.']",['I-Imaging-related followup']
+9001,7,"['Return', 'to', 'the', 'ED', 'for', 'chest', 'pain', 'or', 'shortness', 'of', 'breath', '.']",['I-Case-specific instructions for patient']
+9002,0,"['History', 'of', 'present', 'illness', '.']",[]
+9002,1,"['Colonoscopy', 'is', 'recommended', 'in', '3', 'months', '.']",['I-Procedure-related followup']
+9002,2,"['Call', 'your', 'doctor', 'to', 'schedule', 'a', 'follow-up', 'visit', 'and', 'to', 'review', 'your', 'new', 'warfarin', 'dose', '.']","['I-Appointment-related followup', 'I-Medication-related followups']"
+9002,3,"['Pending', 'results', 'include', 'blood', 'cultures', '.']",['I-Other helpful contextual information']
+9002,4,"['Follow', 'up', 'the', 'pending', 'blood', 'cultures', 'with', 'the', 'primary', 'care', 'physician', '.']","['I-Lab-related followup', 'I-Other helpful contextual information']"
+9002,5,"['She', 'was', 'discharged', 'home', 'in', 'stable', 'condition', '.']",[]

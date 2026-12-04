@@ -1,0 +1,195 @@
+=== ctrl_1337_val ===
+exact	Pivot	Medication			245.0	94.0	1405.0	86.0	0.7227138643067846	0.7401812688821753	0.7313432835820894
+ETUDE attribute rows found: ['Appointment', 'Imaging', 'Lab', 'Medication', 'Other', 'Patient_Instructions', 'Procedure']
+imaging {'TP': 26, 'FP': 10, 'FN': 7} {'TP': 26, 'FP': 10, 'FN': 7} match
+appointment {'TP': 521, 'FP': 60, 'FN': 64} {'TP': 521, 'FP': 60, 'FN': 64} match
+medication {'TP': 245, 'FP': 94, 'FN': 86} {'TP': 245, 'FP': 94, 'FN': 86} match
+procedure {'TP': 30, 'FP': 14, 'FN': 11} {'TP': 30, 'FP': 14, 'FN': 11} match
+lab {'TP': 71, 'FP': 25, 'FN': 42} {'TP': 71, 'FP': 25, 'FN': 42} match
+patient_instructions {'TP': 977, 'FP': 71, 'FN': 119} {'TP': 977, 'FP': 71, 'FN': 119} match
+other {'TP': 18, 'FP': 24, 'FN': 55} {'TP': 18, 'FP': 24, 'FN': 55} match
+ALL MATCH
+micro P / R / F1: 0.8636779505946935 0.8309859154929577 0.8470165993719156
+labels with undefined F1: 0 | macro F1 (mean of per-label F1): 0.7126217505457796
+=== ctrl_1338_val ===
+exact	Pivot	Medication			236.0	93.0	1472.0	95.0	0.7173252279635258	0.7129909365558912	0.7151515151515151
+ETUDE attribute rows found: ['Appointment', 'Imaging', 'Lab', 'Medication', 'Other', 'Patient_Instructions', 'Procedure']
+imaging {'TP': 22, 'FP': 9, 'FN': 11} {'TP': 22, 'FP': 9, 'FN': 11} match
+appointment {'TP': 520, 'FP': 72, 'FN': 65} {'TP': 520, 'FP': 72, 'FN': 65} match
+medication {'TP': 236, 'FP': 93, 'FN': 95} {'TP': 236, 'FP': 93, 'FN': 95} match
+procedure {'TP': 31, 'FP': 10, 'FN': 10} {'TP': 31, 'FP': 10, 'FN': 10} match
+lab {'TP': 85, 'FP': 33, 'FN': 28} {'TP': 85, 'FP': 33, 'FN': 28} match
+patient_instructions {'TP': 1031, 'FP': 130, 'FN': 65} {'TP': 1031, 'FP': 130, 'FN': 65} match
+other {'TP': 14, 'FP': 32, 'FN': 59} {'TP': 14, 'FP': 32, 'FN': 59} match
+ALL MATCH
+micro P / R / F1: 0.8364969801553063 0.8534330985915493 0.8448801742919388
+labels with undefined F1: 0 | macro F1 (mean of per-label F1): 0.7038826336216119
+=== ctrl_1339_val ===
+exact	Pivot	Medication			226.0	79.0	1468.0	105.0	0.740983606557377	0.6827794561933535	0.710691823899371
+ETUDE attribute rows found: ['Appointment', 'Imaging', 'Lab', 'Medication', 'Other', 'Patient_Instructions', 'Procedure']
+imaging {'TP': 20, 'FP': 13, 'FN': 13} {'TP': 20, 'FP': 13, 'FN': 13} match
+appointment {'TP': 529, 'FP': 72, 'FN': 56} {'TP': 529, 'FP': 72, 'FN': 56} match
+medication {'TP': 226, 'FP': 79, 'FN': 105} {'TP': 226, 'FP': 79, 'FN': 105} match
+procedure {'TP': 28, 'FP': 7, 'FN': 13} {'TP': 28, 'FP': 7, 'FN': 13} match
+lab {'TP': 70, 'FP': 30, 'FN': 43} {'TP': 70, 'FP': 30, 'FN': 43} match
+patient_instructions {'TP': 1027, 'FP': 109, 'FN': 69} {'TP': 1027, 'FP': 109, 'FN': 69} match
+other {'TP': 22, 'FP': 33, 'FN': 51} {'TP': 22, 'FP': 33, 'FN': 51} match
+ALL MATCH
+micro P / R / F1: 0.8485651214128035 0.8459507042253521 0.8472558959664976
+labels with undefined F1: 0 | macro F1 (mean of per-label F1): 0.6952780893676919
+=== ctrl_1340_val ===
+exact	Pivot	Medication			213.0	77.0	1467.0	118.0	0.7344827586206897	0.6435045317220544	0.6859903381642511
+ETUDE attribute rows found: ['Appointment', 'Imaging', 'Lab', 'Medication', 'Other', 'Patient_Instructions', 'Procedure']
+imaging {'TP': 19, 'FP': 7, 'FN': 14} {'TP': 19, 'FP': 7, 'FN': 14} match
+appointment {'TP': 537, 'FP': 90, 'FN': 48} {'TP': 537, 'FP': 90, 'FN': 48} match
+medication {'TP': 213, 'FP': 77, 'FN': 118} {'TP': 213, 'FP': 77, 'FN': 118} match
+procedure {'TP': 23, 'FP': 9, 'FN': 18} {'TP': 23, 'FP': 9, 'FN': 18} match
+lab {'TP': 66, 'FP': 45, 'FN': 47} {'TP': 66, 'FP': 45, 'FN': 47} match
+patient_instructions {'TP': 1017, 'FP': 117, 'FN': 79} {'TP': 1017, 'FP': 117, 'FN': 79} match
+other {'TP': 27, 'FP': 47, 'FN': 46} {'TP': 27, 'FP': 47, 'FN': 46} match
+ALL MATCH
+micro P / R / F1: 0.8291194420226679 0.8371478873239436 0.8331143232588699
+labels with undefined F1: 0 | macro F1 (mean of per-label F1): 0.6735820016166839
+=== ctrl_1341_val ===
+exact	Pivot	Medication			214.0	120.0	1457.0	117.0	0.6407185628742516	0.6465256797583081	0.643609022556391
+ETUDE attribute rows found: ['Appointment', 'Imaging', 'Lab', 'Medication', 'Other', 'Patient_Instructions', 'Procedure']
+imaging {'TP': 21, 'FP': 8, 'FN': 12} {'TP': 21, 'FP': 8, 'FN': 12} match
+appointment {'TP': 535, 'FP': 101, 'FN': 50} {'TP': 535, 'FP': 101, 'FN': 50} match
+medication {'TP': 214, 'FP': 120, 'FN': 117} {'TP': 214, 'FP': 120, 'FN': 117} match
+procedure {'TP': 28, 'FP': 21, 'FN': 13} {'TP': 28, 'FP': 21, 'FN': 13} match
+lab {'TP': 75, 'FP': 34, 'FN': 38} {'TP': 75, 'FP': 34, 'FN': 38} match
+patient_instructions {'TP': 1017, 'FP': 115, 'FN': 79} {'TP': 1017, 'FP': 115, 'FN': 79} match
+other {'TP': 20, 'FP': 28, 'FN': 53} {'TP': 20, 'FP': 28, 'FN': 53} match
+ALL MATCH
+micro P / R / F1: 0.8172871202396235 0.840669014084507 0.828813191581688
+labels with undefined F1: 0 | macro F1 (mean of per-label F1): 0.6769660079147107
+=== treat_1337_val ===
+exact	Pivot	Medication			216.0	65.0	1467.0	115.0	0.7686832740213523	0.6525679758308157	0.7058823529411765
+ETUDE attribute rows found: ['Appointment', 'Imaging', 'Lab', 'Medication', 'Other', 'Patient_Instructions', 'Procedure']
+imaging {'TP': 19, 'FP': 1, 'FN': 14} {'TP': 19, 'FP': 1, 'FN': 14} match
+appointment {'TP': 532, 'FP': 78, 'FN': 53} {'TP': 532, 'FP': 78, 'FN': 53} match
+medication {'TP': 216, 'FP': 65, 'FN': 115} {'TP': 216, 'FP': 65, 'FN': 115} match
+procedure {'TP': 32, 'FP': 17, 'FN': 9} {'TP': 32, 'FP': 17, 'FN': 9} match
+lab {'TP': 75, 'FP': 38, 'FN': 38} {'TP': 75, 'FP': 38, 'FN': 38} match
+patient_instructions {'TP': 997, 'FP': 93, 'FN': 99} {'TP': 997, 'FP': 93, 'FN': 99} match
+other {'TP': 24, 'FP': 40, 'FN': 49} {'TP': 24, 'FP': 40, 'FN': 49} match
+ALL MATCH
+micro P / R / F1: 0.8509205208801077 0.8340669014084507 0.8424094243165149
+labels with undefined F1: 0 | macro F1 (mean of per-label F1): 0.7072287552622394
+=== treat_1338_val ===
+exact	Pivot	Medication			232.0	92.0	1456.0	99.0	0.7160493827160493	0.7009063444108762	0.7083969465648855
+ETUDE attribute rows found: ['Appointment', 'Imaging', 'Lab', 'Medication', 'Other', 'Patient_Instructions', 'Procedure']
+imaging {'TP': 16, 'FP': 5, 'FN': 17} {'TP': 16, 'FP': 5, 'FN': 17} match
+appointment {'TP': 518, 'FP': 101, 'FN': 67} {'TP': 518, 'FP': 101, 'FN': 67} match
+medication {'TP': 232, 'FP': 92, 'FN': 99} {'TP': 232, 'FP': 92, 'FN': 99} match
+procedure {'TP': 27, 'FP': 11, 'FN': 14} {'TP': 27, 'FP': 11, 'FN': 14} match
+lab {'TP': 72, 'FP': 47, 'FN': 41} {'TP': 72, 'FP': 47, 'FN': 41} match
+patient_instructions {'TP': 992, 'FP': 79, 'FN': 104} {'TP': 992, 'FP': 79, 'FN': 104} match
+other {'TP': 21, 'FP': 41, 'FN': 52} {'TP': 21, 'FP': 41, 'FN': 52} match
+ALL MATCH
+micro P / R / F1: 0.8331854480922803 0.8265845070422535 0.8298718515245248
+labels with undefined F1: 0 | macro F1 (mean of per-label F1): 0.6703358827342943
+=== treat_1339_val ===
+exact	Pivot	Medication			238.0	115.0	1498.0	93.0	0.6742209631728046	0.7190332326283988	0.6959064327485379
+ETUDE attribute rows found: ['Appointment', 'Imaging', 'Lab', 'Medication', 'Other', 'Patient_Instructions', 'Procedure']
+imaging {'TP': 21, 'FP': 17, 'FN': 12} {'TP': 21, 'FP': 17, 'FN': 12} match
+appointment {'TP': 527, 'FP': 78, 'FN': 58} {'TP': 527, 'FP': 78, 'FN': 58} match
+medication {'TP': 238, 'FP': 115, 'FN': 93} {'TP': 238, 'FP': 115, 'FN': 93} match
+procedure {'TP': 30, 'FP': 10, 'FN': 11} {'TP': 30, 'FP': 10, 'FN': 11} match
+lab {'TP': 83, 'FP': 62, 'FN': 30} {'TP': 83, 'FP': 62, 'FN': 30} match
+patient_instructions {'TP': 997, 'FP': 106, 'FN': 99} {'TP': 997, 'FP': 106, 'FN': 99} match
+other {'TP': 28, 'FP': 65, 'FN': 45} {'TP': 28, 'FP': 65, 'FN': 45} match
+ALL MATCH
+micro P / R / F1: 0.8094236432477914 0.846830985915493 0.8277048827704884
+labels with undefined F1: 0 | macro F1 (mean of per-label F1): 0.6859209732095479
+=== treat_1340_val ===
+exact	Pivot	Medication			227.0	111.0	1509.0	104.0	0.6715976331360947	0.6858006042296072	0.6786248131539611
+ETUDE attribute rows found: ['Appointment', 'Imaging', 'Lab', 'Medication', 'Other', 'Patient_Instructions', 'Procedure']
+imaging {'TP': 17, 'FP': 3, 'FN': 16} {'TP': 17, 'FP': 3, 'FN': 16} match
+appointment {'TP': 500, 'FP': 64, 'FN': 85} {'TP': 500, 'FP': 64, 'FN': 85} match
+medication {'TP': 227, 'FP': 111, 'FN': 104} {'TP': 227, 'FP': 111, 'FN': 104} match
+procedure {'TP': 30, 'FP': 40, 'FN': 11} {'TP': 30, 'FP': 40, 'FN': 11} match
+lab {'TP': 72, 'FP': 35, 'FN': 41} {'TP': 72, 'FP': 35, 'FN': 41} match
+patient_instructions {'TP': 1021, 'FP': 126, 'FN': 75} {'TP': 1021, 'FP': 126, 'FN': 75} match
+other {'TP': 25, 'FP': 64, 'FN': 48} {'TP': 25, 'FP': 64, 'FN': 48} match
+ALL MATCH
+micro P / R / F1: 0.8102783725910064 0.8327464788732394 0.8213588018233123
+labels with undefined F1: 0 | macro F1 (mean of per-label F1): 0.6577960157202583
+=== treat_1341_val ===
+exact	Pivot	Medication			230.0	141.0	1420.0	101.0	0.6199460916442049	0.6948640483383686	0.6552706552706552
+ETUDE attribute rows found: ['Appointment', 'Imaging', 'Lab', 'Medication', 'Other', 'Patient_Instructions', 'Procedure']
+imaging {'TP': 14, 'FP': 13, 'FN': 19} {'TP': 14, 'FP': 13, 'FN': 19} match
+appointment {'TP': 526, 'FP': 81, 'FN': 59} {'TP': 526, 'FP': 81, 'FN': 59} match
+medication {'TP': 230, 'FP': 141, 'FN': 101} {'TP': 230, 'FP': 141, 'FN': 101} match
+procedure {'TP': 29, 'FP': 42, 'FN': 12} {'TP': 29, 'FP': 42, 'FN': 12} match
+lab {'TP': 60, 'FP': 21, 'FN': 53} {'TP': 60, 'FP': 21, 'FN': 53} match
+patient_instructions {'TP': 1008, 'FP': 101, 'FN': 88} {'TP': 1008, 'FP': 101, 'FN': 88} match
+other {'TP': 23, 'FP': 44, 'FN': 50} {'TP': 23, 'FP': 44, 'FN': 50} match
+ALL MATCH
+micro P / R / F1: 0.8101157308186884 0.8318661971830986 0.8208469055374594
+labels with undefined F1: 0 | macro F1 (mean of per-label F1): 0.6262512348932864
+=== treatB_1337_val ===
+exact	Pivot	Medication			234.0	116.0	1495.0	97.0	0.6685714285714286	0.7069486404833837	0.6872246696035241
+ETUDE attribute rows found: ['Appointment', 'Imaging', 'Lab', 'Medication', 'Other', 'Patient_Instructions', 'Procedure']
+imaging {'TP': 18, 'FP': 3, 'FN': 15} {'TP': 18, 'FP': 3, 'FN': 15} match
+appointment {'TP': 530, 'FP': 103, 'FN': 55} {'TP': 530, 'FP': 103, 'FN': 55} match
+medication {'TP': 234, 'FP': 116, 'FN': 97} {'TP': 234, 'FP': 116, 'FN': 97} match
+procedure {'TP': 30, 'FP': 18, 'FN': 11} {'TP': 30, 'FP': 18, 'FN': 11} match
+lab {'TP': 76, 'FP': 32, 'FN': 37} {'TP': 76, 'FP': 32, 'FN': 37} match
+patient_instructions {'TP': 1017, 'FP': 118, 'FN': 79} {'TP': 1017, 'FP': 118, 'FN': 79} match
+other {'TP': 21, 'FP': 78, 'FN': 52} {'TP': 21, 'FP': 78, 'FN': 52} match
+ALL MATCH
+micro P / R / F1: 0.8045112781954887 0.8477112676056338 0.8255465066438061
+labels with undefined F1: 0 | macro F1 (mean of per-label F1): 0.6774279182148647
+=== treatB_1338_val ===
+exact	Pivot	Medication			233.0	99.0	1486.0	98.0	0.7018072289156626	0.7039274924471299	0.7028657616892912
+ETUDE attribute rows found: ['Appointment', 'Imaging', 'Lab', 'Medication', 'Other', 'Patient_Instructions', 'Procedure']
+imaging {'TP': 18, 'FP': 7, 'FN': 15} {'TP': 18, 'FP': 7, 'FN': 15} match
+appointment {'TP': 535, 'FP': 82, 'FN': 50} {'TP': 535, 'FP': 82, 'FN': 50} match
+medication {'TP': 233, 'FP': 99, 'FN': 98} {'TP': 233, 'FP': 99, 'FN': 98} match
+procedure {'TP': 26, 'FP': 22, 'FN': 15} {'TP': 26, 'FP': 22, 'FN': 15} match
+lab {'TP': 74, 'FP': 24, 'FN': 39} {'TP': 74, 'FP': 24, 'FN': 39} match
+patient_instructions {'TP': 1043, 'FP': 134, 'FN': 53} {'TP': 1043, 'FP': 134, 'FN': 53} match
+other {'TP': 24, 'FP': 65, 'FN': 49} {'TP': 24, 'FP': 65, 'FN': 49} match
+ALL MATCH
+micro P / R / F1: 0.8185247275775356 0.8595950704225352 0.8385573207385143
+labels with undefined F1: 0 | macro F1 (mean of per-label F1): 0.6733508682469596
+=== treatB_1339_val ===
+exact	Pivot	Medication			225.0	82.0	1490.0	106.0	0.7328990228013029	0.6797583081570997	0.7053291536050156
+ETUDE attribute rows found: ['Appointment', 'Imaging', 'Lab', 'Medication', 'Other', 'Patient_Instructions', 'Procedure']
+imaging {'TP': 22, 'FP': 4, 'FN': 11} {'TP': 22, 'FP': 4, 'FN': 11} match
+appointment {'TP': 521, 'FP': 68, 'FN': 64} {'TP': 521, 'FP': 68, 'FN': 64} match
+medication {'TP': 225, 'FP': 82, 'FN': 106} {'TP': 225, 'FP': 82, 'FN': 106} match
+procedure {'TP': 24, 'FP': 8, 'FN': 17} {'TP': 24, 'FP': 8, 'FN': 17} match
+lab {'TP': 73, 'FP': 38, 'FN': 40} {'TP': 73, 'FP': 38, 'FN': 40} match
+patient_instructions {'TP': 1006, 'FP': 90, 'FN': 90} {'TP': 1006, 'FP': 90, 'FN': 90} match
+other {'TP': 27, 'FP': 42, 'FN': 46} {'TP': 27, 'FP': 42, 'FN': 46} match
+ALL MATCH
+micro P / R / F1: 0.8511210762331839 0.835387323943662 0.8431808085295425
+labels with undefined F1: 0 | macro F1 (mean of per-label F1): 0.7065915160438407
+=== treatB_1340_val ===
+exact	Pivot	Medication			235.0	103.0	1467.0	96.0	0.6952662721893491	0.7099697885196374	0.70254110612855
+ETUDE attribute rows found: ['Appointment', 'Imaging', 'Lab', 'Medication', 'Other', 'Patient_Instructions', 'Procedure']
+imaging {'TP': 17, 'FP': 6, 'FN': 16} {'TP': 17, 'FP': 6, 'FN': 16} match
+appointment {'TP': 518, 'FP': 95, 'FN': 67} {'TP': 518, 'FP': 95, 'FN': 67} match
+medication {'TP': 235, 'FP': 103, 'FN': 96} {'TP': 235, 'FP': 103, 'FN': 96} match
+procedure {'TP': 23, 'FP': 8, 'FN': 18} {'TP': 23, 'FP': 8, 'FN': 18} match
+lab {'TP': 66, 'FP': 27, 'FN': 47} {'TP': 66, 'FP': 27, 'FN': 47} match
+patient_instructions {'TP': 1025, 'FP': 143, 'FN': 71} {'TP': 1025, 'FP': 143, 'FN': 71} match
+other {'TP': 21, 'FP': 44, 'FN': 52} {'TP': 21, 'FP': 44, 'FN': 52} match
+ALL MATCH
+micro P / R / F1: 0.8172458172458172 0.8384683098591549 0.8277210514881599
+labels with undefined F1: 0 | macro F1 (mean of per-label F1): 0.6662784333503508
+=== treatB_1341_val ===
+exact	Pivot	Medication			239.0	115.0	1478.0	92.0	0.6751412429378532	0.7220543806646526	0.6978102189781022
+ETUDE attribute rows found: ['Appointment', 'Imaging', 'Lab', 'Medication', 'Other', 'Patient_Instructions', 'Procedure']
+imaging {'TP': 18, 'FP': 4, 'FN': 15} {'TP': 18, 'FP': 4, 'FN': 15} match
+appointment {'TP': 530, 'FP': 75, 'FN': 55} {'TP': 530, 'FP': 75, 'FN': 55} match
+medication {'TP': 239, 'FP': 115, 'FN': 92} {'TP': 239, 'FP': 115, 'FN': 92} match
+procedure {'TP': 24, 'FP': 5, 'FN': 17} {'TP': 24, 'FP': 5, 'FN': 17} match
+lab {'TP': 83, 'FP': 40, 'FN': 30} {'TP': 83, 'FP': 40, 'FN': 30} match
+patient_instructions {'TP': 1026, 'FP': 110, 'FN': 70} {'TP': 1026, 'FP': 110, 'FN': 70} match
+other {'TP': 20, 'FP': 29, 'FN': 53} {'TP': 20, 'FP': 29, 'FN': 53} match
+ALL MATCH
+micro P / R / F1: 0.8369283865401208 0.8538732394366197 0.8453159041394336
+labels with undefined F1: 0 | macro F1 (mean of per-label F1): 0.6970628262051456

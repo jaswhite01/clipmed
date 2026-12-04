@@ -1,0 +1,9 @@
+# model: clip_dnote | predictions: ~/results/clip_train_dnote/train_predictions.csv
+rows 76576 | skipped 78 | gold Medication 1441
+set               hits     prec   recall |  neg_hits  neg_gold   neg_prec     gold/500
+old_any           4971    0.141    0.488 |      4288        90      0.021           10
+verb_only         4587    0.099    0.316 |      4176        93      0.022           11
+evidence_only     9249    0.078    0.498 |      8457        71      0.008            4
+verb+evidence      959    0.208    0.138 |       772        30      0.039           19
+duration+evid      409    0.746    0.212 |        91         6      0.066           33
+new_any           1270    0.347    0.306 |       825        33      0.040           20

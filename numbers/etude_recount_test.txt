@@ -1,0 +1,224 @@
+notes: 100 | rows written: 1959 of 15591
+=== clip_test_dnote ===
+exact	Pivot	Medication			166.0	93.0	1627.0	73.0	0.640926640926641	0.694560669456067	0.6666666666666666
+ETUDE attribute rows found: ['Appointment', 'Imaging', 'Lab', 'Medication', 'Other', 'Patient_Instructions', 'Procedure']
+imaging {'TP': 18, 'FP': 8, 'FN': 19} {'TP': 18, 'FP': 8, 'FN': 19} match
+appointment {'TP': 574, 'FP': 71, 'FN': 86} {'TP': 574, 'FP': 71, 'FN': 86} match
+medication {'TP': 166, 'FP': 93, 'FN': 73} {'TP': 166, 'FP': 93, 'FN': 73} match
+procedure {'TP': 23, 'FP': 16, 'FN': 12} {'TP': 23, 'FP': 16, 'FN': 12} match
+lab {'TP': 95, 'FP': 26, 'FN': 37} {'TP': 95, 'FP': 26, 'FN': 37} match
+patient_instructions {'TP': 906, 'FP': 139, 'FN': 247} {'TP': 906, 'FP': 139, 'FN': 247} match
+other {'TP': 25, 'FP': 48, 'FN': 54} {'TP': 25, 'FP': 48, 'FN': 54} match
+ALL MATCH
+micro P / R / F1: 0.8183876811594203 0.7738758029978586 0.7955095751705921
+labels with undefined F1: 0 | macro F1 (mean of per-label F1): 0.6633902374711379
+notes: 100 | rows written: 1920 of 15591
+=== ctrl_1337_test ===
+exact	Pivot	Medication			170.0	98.0	1583.0	69.0	0.6343283582089553	0.7112970711297071	0.6706114398422091
+ETUDE attribute rows found: ['Appointment', 'Imaging', 'Lab', 'Medication', 'Other', 'Patient_Instructions', 'Procedure']
+imaging {'TP': 22, 'FP': 17, 'FN': 15} {'TP': 22, 'FP': 17, 'FN': 15} match
+appointment {'TP': 574, 'FP': 65, 'FN': 86} {'TP': 574, 'FP': 65, 'FN': 86} match
+medication {'TP': 170, 'FP': 98, 'FN': 69} {'TP': 170, 'FP': 98, 'FN': 69} match
+procedure {'TP': 18, 'FP': 12, 'FN': 17} {'TP': 18, 'FP': 12, 'FN': 17} match
+lab {'TP': 95, 'FP': 28, 'FN': 37} {'TP': 95, 'FP': 28, 'FN': 37} match
+patient_instructions {'TP': 882, 'FP': 115, 'FN': 271} {'TP': 882, 'FP': 115, 'FN': 271} match
+other {'TP': 19, 'FP': 29, 'FN': 60} {'TP': 19, 'FP': 29, 'FN': 60} match
+ALL MATCH
+micro P / R / F1: 0.8302238805970149 0.7623126338329764 0.7948202723822281
+labels with undefined F1: 0 | macro F1 (mean of per-label F1): 0.6502767788543
+notes: 100 | rows written: 1969 of 15591
+=== ctrl_1338_test ===
+exact	Pivot	Medication			164.0	88.0	1642.0	75.0	0.6507936507936508	0.6861924686192469	0.6680244399185336
+ETUDE attribute rows found: ['Appointment', 'Imaging', 'Lab', 'Medication', 'Other', 'Patient_Instructions', 'Procedure']
+imaging {'TP': 20, 'FP': 16, 'FN': 17} {'TP': 20, 'FP': 16, 'FN': 17} match
+appointment {'TP': 583, 'FP': 80, 'FN': 77} {'TP': 583, 'FP': 80, 'FN': 77} match
+medication {'TP': 164, 'FP': 88, 'FN': 75} {'TP': 164, 'FP': 88, 'FN': 75} match
+procedure {'TP': 20, 'FP': 4, 'FN': 15} {'TP': 20, 'FP': 4, 'FN': 15} match
+lab {'TP': 101, 'FP': 28, 'FN': 31} {'TP': 101, 'FP': 28, 'FN': 31} match
+patient_instructions {'TP': 927, 'FP': 171, 'FN': 226} {'TP': 927, 'FP': 171, 'FN': 226} match
+other {'TP': 18, 'FP': 28, 'FN': 61} {'TP': 18, 'FP': 28, 'FN': 61} match
+ALL MATCH
+micro P / R / F1: 0.8153914590747331 0.7850107066381157 0.7999127209251583
+labels with undefined F1: 0 | macro F1 (mean of per-label F1): 0.6658351939455426
+notes: 100 | rows written: 1921 of 15591
+=== ctrl_1339_test ===
+exact	Pivot	Medication			160.0	78.0	1604.0	79.0	0.6722689075630253	0.6694560669456067	0.6708595387840671
+ETUDE attribute rows found: ['Appointment', 'Imaging', 'Lab', 'Medication', 'Other', 'Patient_Instructions', 'Procedure']
+imaging {'TP': 20, 'FP': 11, 'FN': 17} {'TP': 20, 'FP': 11, 'FN': 17} match
+appointment {'TP': 593, 'FP': 83, 'FN': 67} {'TP': 593, 'FP': 83, 'FN': 67} match
+medication {'TP': 160, 'FP': 78, 'FN': 79} {'TP': 160, 'FP': 78, 'FN': 79} match
+procedure {'TP': 16, 'FP': 5, 'FN': 19} {'TP': 16, 'FP': 5, 'FN': 19} match
+lab {'TP': 86, 'FP': 21, 'FN': 46} {'TP': 86, 'FP': 21, 'FN': 46} match
+patient_instructions {'TP': 919, 'FP': 104, 'FN': 234} {'TP': 919, 'FP': 104, 'FN': 234} match
+other {'TP': 26, 'FP': 33, 'FN': 53} {'TP': 26, 'FP': 33, 'FN': 53} match
+ALL MATCH
+micro P / R / F1: 0.8445475638051044 0.7794432548179872 0.8106904231625836
+labels with undefined F1: 0 | macro F1 (mean of per-label F1): 0.6656277055778533
+notes: 100 | rows written: 1942 of 15591
+=== ctrl_1340_test ===
+exact	Pivot	Medication			160.0	84.0	1619.0	79.0	0.6557377049180327	0.6694560669456067	0.6625258799171843
+ETUDE attribute rows found: ['Appointment', 'Imaging', 'Lab', 'Medication', 'Other', 'Patient_Instructions', 'Procedure']
+imaging {'TP': 15, 'FP': 0, 'FN': 22} {'TP': 15, 'FP': 0, 'FN': 22} match
+appointment {'TP': 599, 'FP': 96, 'FN': 61} {'TP': 599, 'FP': 96, 'FN': 61} match
+medication {'TP': 160, 'FP': 84, 'FN': 79} {'TP': 160, 'FP': 84, 'FN': 79} match
+procedure {'TP': 17, 'FP': 8, 'FN': 18} {'TP': 17, 'FP': 8, 'FN': 18} match
+lab {'TP': 98, 'FP': 39, 'FN': 34} {'TP': 98, 'FP': 39, 'FN': 34} match
+patient_instructions {'TP': 904, 'FP': 144, 'FN': 249} {'TP': 904, 'FP': 144, 'FN': 249} match
+other {'TP': 36, 'FP': 49, 'FN': 43} {'TP': 36, 'FP': 49, 'FN': 43} match
+ALL MATCH
+micro P / R / F1: 0.8132503334815474 0.7832976445396146 0.7979930191972078
+labels with undefined F1: 0 | macro F1 (mean of per-label F1): 0.6684774554592003
+notes: 100 | rows written: 1951 of 15591
+=== ctrl_1341_test ===
+exact	Pivot	Medication			155.0	97.0	1615.0	84.0	0.6150793650793651	0.6485355648535565	0.6313645621181263
+ETUDE attribute rows found: ['Appointment', 'Imaging', 'Lab', 'Medication', 'Other', 'Patient_Instructions', 'Procedure']
+imaging {'TP': 20, 'FP': 9, 'FN': 17} {'TP': 20, 'FP': 9, 'FN': 17} match
+appointment {'TP': 594, 'FP': 95, 'FN': 66} {'TP': 594, 'FP': 95, 'FN': 66} match
+medication {'TP': 155, 'FP': 97, 'FN': 84} {'TP': 155, 'FP': 97, 'FN': 84} match
+procedure {'TP': 17, 'FP': 19, 'FN': 18} {'TP': 17, 'FP': 19, 'FN': 18} match
+lab {'TP': 102, 'FP': 33, 'FN': 30} {'TP': 102, 'FP': 33, 'FN': 30} match
+patient_instructions {'TP': 907, 'FP': 104, 'FN': 246} {'TP': 907, 'FP': 104, 'FN': 246} match
+other {'TP': 21, 'FP': 32, 'FN': 58} {'TP': 21, 'FP': 32, 'FN': 58} match
+ALL MATCH
+micro P / R / F1: 0.8235827664399092 0.7777301927194861 0.7999999999999999
+labels with undefined F1: 0 | macro F1 (mean of per-label F1): 0.6453485687964349
+notes: 100 | rows written: 1914 of 15591
+=== treat_1337_test ===
+exact	Pivot	Medication			153.0	57.0	1618.0	86.0	0.7285714285714285	0.6401673640167364	0.6815144766146993
+ETUDE attribute rows found: ['Appointment', 'Imaging', 'Lab', 'Medication', 'Other', 'Patient_Instructions', 'Procedure']
+imaging {'TP': 18, 'FP': 7, 'FN': 19} {'TP': 18, 'FP': 7, 'FN': 19} match
+appointment {'TP': 591, 'FP': 79, 'FN': 69} {'TP': 591, 'FP': 79, 'FN': 69} match
+medication {'TP': 153, 'FP': 57, 'FN': 86} {'TP': 153, 'FP': 57, 'FN': 86} match
+procedure {'TP': 24, 'FP': 13, 'FN': 11} {'TP': 24, 'FP': 13, 'FN': 11} match
+lab {'TP': 86, 'FP': 26, 'FN': 46} {'TP': 86, 'FP': 26, 'FN': 46} match
+patient_instructions {'TP': 896, 'FP': 91, 'FN': 257} {'TP': 896, 'FP': 91, 'FN': 257} match
+other {'TP': 26, 'FP': 37, 'FN': 53} {'TP': 26, 'FP': 37, 'FN': 53} match
+ALL MATCH
+micro P / R / F1: 0.8526615969581749 0.7683083511777302 0.8082901554404146
+labels with undefined F1: 0 | macro F1 (mean of per-label F1): 0.6751495003626482
+notes: 100 | rows written: 1936 of 15591
+=== treat_1338_test ===
+exact	Pivot	Medication			149.0	85.0	1612.0	90.0	0.6367521367521367	0.6234309623430963	0.6300211416490487
+ETUDE attribute rows found: ['Appointment', 'Imaging', 'Lab', 'Medication', 'Other', 'Patient_Instructions', 'Procedure']
+imaging {'TP': 17, 'FP': 0, 'FN': 20} {'TP': 17, 'FP': 0, 'FN': 20} match
+appointment {'TP': 589, 'FP': 85, 'FN': 71} {'TP': 589, 'FP': 85, 'FN': 71} match
+medication {'TP': 149, 'FP': 85, 'FN': 90} {'TP': 149, 'FP': 85, 'FN': 90} match
+procedure {'TP': 16, 'FP': 7, 'FN': 19} {'TP': 16, 'FP': 7, 'FN': 19} match
+lab {'TP': 101, 'FP': 44, 'FN': 31} {'TP': 101, 'FP': 44, 'FN': 31} match
+patient_instructions {'TP': 891, 'FP': 105, 'FN': 262} {'TP': 891, 'FP': 105, 'FN': 262} match
+other {'TP': 26, 'FP': 33, 'FN': 53} {'TP': 26, 'FP': 33, 'FN': 53} match
+ALL MATCH
+micro P / R / F1: 0.8328677839851024 0.7661670235546039 0.7981262547401294
+labels with undefined F1: 0 | macro F1 (mean of per-label F1): 0.6613871065432887
+notes: 100 | rows written: 1971 of 15591
+=== treat_1339_test ===
+exact	Pivot	Medication			167.0	94.0	1638.0	72.0	0.6398467432950191	0.698744769874477	0.6679999999999999
+ETUDE attribute rows found: ['Appointment', 'Imaging', 'Lab', 'Medication', 'Other', 'Patient_Instructions', 'Procedure']
+imaging {'TP': 22, 'FP': 21, 'FN': 15} {'TP': 22, 'FP': 21, 'FN': 15} match
+appointment {'TP': 578, 'FP': 75, 'FN': 82} {'TP': 578, 'FP': 75, 'FN': 82} match
+medication {'TP': 167, 'FP': 94, 'FN': 72} {'TP': 167, 'FP': 94, 'FN': 72} match
+procedure {'TP': 20, 'FP': 9, 'FN': 15} {'TP': 20, 'FP': 9, 'FN': 15} match
+lab {'TP': 115, 'FP': 50, 'FN': 17} {'TP': 115, 'FP': 50, 'FN': 17} match
+patient_instructions {'TP': 862, 'FP': 94, 'FN': 291} {'TP': 862, 'FP': 94, 'FN': 291} match
+other {'TP': 30, 'FP': 65, 'FN': 49} {'TP': 30, 'FP': 65, 'FN': 49} match
+ALL MATCH
+micro P / R / F1: 0.8147138964577657 0.7683083511777302 0.7908309455587393
+labels with undefined F1: 0 | macro F1 (mean of per-label F1): 0.6657305561116994
+notes: 100 | rows written: 1962 of 15591
+=== treat_1340_test ===
+exact	Pivot	Medication			160.0	99.0	1624.0	79.0	0.6177606177606177	0.6694560669456067	0.6425702811244979
+ETUDE attribute rows found: ['Appointment', 'Imaging', 'Lab', 'Medication', 'Other', 'Patient_Instructions', 'Procedure']
+imaging {'TP': 18, 'FP': 5, 'FN': 19} {'TP': 18, 'FP': 5, 'FN': 19} match
+appointment {'TP': 560, 'FP': 48, 'FN': 100} {'TP': 560, 'FP': 48, 'FN': 100} match
+medication {'TP': 160, 'FP': 99, 'FN': 79} {'TP': 160, 'FP': 99, 'FN': 79} match
+procedure {'TP': 21, 'FP': 33, 'FN': 14} {'TP': 21, 'FP': 33, 'FN': 14} match
+lab {'TP': 99, 'FP': 22, 'FN': 33} {'TP': 99, 'FP': 22, 'FN': 33} match
+patient_instructions {'TP': 932, 'FP': 164, 'FN': 221} {'TP': 932, 'FP': 164, 'FN': 221} match
+other {'TP': 25, 'FP': 37, 'FN': 54} {'TP': 25, 'FP': 37, 'FN': 54} match
+ALL MATCH
+micro P / R / F1: 0.8164642375168691 0.7773019271948608 0.796401930671347
+labels with undefined F1: 0 | macro F1 (mean of per-label F1): 0.6519703687147781
+notes: 100 | rows written: 1950 of 15591
+=== treat_1341_test ===
+exact	Pivot	Medication			165.0	120.0	1591.0	74.0	0.5789473684210527	0.6903765690376569	0.6297709923664122
+ETUDE attribute rows found: ['Appointment', 'Imaging', 'Lab', 'Medication', 'Other', 'Patient_Instructions', 'Procedure']
+imaging {'TP': 11, 'FP': 11, 'FN': 26} {'TP': 11, 'FP': 11, 'FN': 26} match
+appointment {'TP': 583, 'FP': 92, 'FN': 77} {'TP': 583, 'FP': 92, 'FN': 77} match
+medication {'TP': 165, 'FP': 120, 'FN': 74} {'TP': 165, 'FP': 120, 'FN': 74} match
+procedure {'TP': 22, 'FP': 37, 'FN': 13} {'TP': 22, 'FP': 37, 'FN': 13} match
+lab {'TP': 77, 'FP': 16, 'FN': 55} {'TP': 77, 'FP': 16, 'FN': 55} match
+patient_instructions {'TP': 924, 'FP': 162, 'FN': 229} {'TP': 924, 'FP': 162, 'FN': 229} match
+other {'TP': 27, 'FP': 52, 'FN': 52} {'TP': 27, 'FP': 52, 'FN': 52} match
+ALL MATCH
+micro P / R / F1: 0.7868638538494998 0.7747323340471092 0.7807509710832973
+labels with undefined F1: 0 | macro F1 (mean of per-label F1): 0.5993901083987498
+notes: 100 | rows written: 1997 of 15591
+=== treatB_1337_test ===
+exact	Pivot	Medication			173.0	113.0	1645.0	66.0	0.6048951048951049	0.7238493723849372	0.6590476190476191
+ETUDE attribute rows found: ['Appointment', 'Imaging', 'Lab', 'Medication', 'Other', 'Patient_Instructions', 'Procedure']
+imaging {'TP': 14, 'FP': 1, 'FN': 23} {'TP': 14, 'FP': 1, 'FN': 23} match
+appointment {'TP': 593, 'FP': 96, 'FN': 67} {'TP': 593, 'FP': 96, 'FN': 67} match
+medication {'TP': 173, 'FP': 113, 'FN': 66} {'TP': 173, 'FP': 113, 'FN': 66} match
+procedure {'TP': 22, 'FP': 10, 'FN': 13} {'TP': 22, 'FP': 10, 'FN': 13} match
+lab {'TP': 103, 'FP': 28, 'FN': 29} {'TP': 103, 'FP': 28, 'FN': 29} match
+patient_instructions {'TP': 912, 'FP': 143, 'FN': 241} {'TP': 912, 'FP': 143, 'FN': 241} match
+other {'TP': 22, 'FP': 61, 'FN': 57} {'TP': 22, 'FP': 61, 'FN': 57} match
+ALL MATCH
+micro P / R / F1: 0.802706241815801 0.7875802997858672 0.795071335927367
+labels with undefined F1: 0 | macro F1 (mean of per-label F1): 0.6591938839377839
+notes: 100 | rows written: 1970 of 15591
+=== treatB_1338_test ===
+exact	Pivot	Medication			161.0	93.0	1638.0	78.0	0.6338582677165354	0.6736401673640168	0.6531440162271804
+ETUDE attribute rows found: ['Appointment', 'Imaging', 'Lab', 'Medication', 'Other', 'Patient_Instructions', 'Procedure']
+imaging {'TP': 22, 'FP': 16, 'FN': 15} {'TP': 22, 'FP': 16, 'FN': 15} match
+appointment {'TP': 590, 'FP': 86, 'FN': 70} {'TP': 590, 'FP': 86, 'FN': 70} match
+medication {'TP': 161, 'FP': 93, 'FN': 78} {'TP': 161, 'FP': 93, 'FN': 78} match
+procedure {'TP': 20, 'FP': 10, 'FN': 15} {'TP': 20, 'FP': 10, 'FN': 15} match
+lab {'TP': 98, 'FP': 20, 'FN': 34} {'TP': 98, 'FP': 20, 'FN': 34} match
+patient_instructions {'TP': 946, 'FP': 158, 'FN': 207} {'TP': 946, 'FP': 158, 'FN': 207} match
+other {'TP': 26, 'FP': 66, 'FN': 53} {'TP': 26, 'FP': 66, 'FN': 53} match
+ALL MATCH
+micro P / R / F1: 0.8057958477508651 0.7978586723768737 0.8018076178179472
+labels with undefined F1: 0 | macro F1 (mean of per-label F1): 0.6664004717598185
+notes: 100 | rows written: 1930 of 15591
+=== treatB_1339_test ===
+exact	Pivot	Medication			160.0	70.0	1621.0	79.0	0.6956521739130435	0.6694560669456067	0.6823027718550106
+ETUDE attribute rows found: ['Appointment', 'Imaging', 'Lab', 'Medication', 'Other', 'Patient_Instructions', 'Procedure']
+imaging {'TP': 20, 'FP': 6, 'FN': 17} {'TP': 20, 'FP': 6, 'FN': 17} match
+appointment {'TP': 584, 'FP': 67, 'FN': 76} {'TP': 584, 'FP': 67, 'FN': 76} match
+medication {'TP': 160, 'FP': 70, 'FN': 79} {'TP': 160, 'FP': 70, 'FN': 79} match
+procedure {'TP': 17, 'FP': 8, 'FN': 18} {'TP': 17, 'FP': 8, 'FN': 18} match
+lab {'TP': 91, 'FP': 22, 'FN': 41} {'TP': 91, 'FP': 22, 'FN': 41} match
+patient_instructions {'TP': 901, 'FP': 90, 'FN': 252} {'TP': 901, 'FP': 90, 'FN': 252} match
+other {'TP': 23, 'FP': 36, 'FN': 56} {'TP': 23, 'FP': 36, 'FN': 56} match
+ALL MATCH
+micro P / R / F1: 0.8572792362768497 0.7691648822269808 0.8108352144469526
+labels with undefined F1: 0 | macro F1 (mean of per-label F1): 0.6702126548332142
+notes: 100 | rows written: 1947 of 15591
+=== treatB_1340_test ===
+exact	Pivot	Medication			159.0	100.0	1608.0	80.0	0.6138996138996139	0.6652719665271967	0.6385542168674699
+ETUDE attribute rows found: ['Appointment', 'Imaging', 'Lab', 'Medication', 'Other', 'Patient_Instructions', 'Procedure']
+imaging {'TP': 20, 'FP': 6, 'FN': 17} {'TP': 20, 'FP': 6, 'FN': 17} match
+appointment {'TP': 581, 'FP': 91, 'FN': 79} {'TP': 581, 'FP': 91, 'FN': 79} match
+medication {'TP': 159, 'FP': 100, 'FN': 80} {'TP': 159, 'FP': 100, 'FN': 80} match
+procedure {'TP': 17, 'FP': 2, 'FN': 18} {'TP': 17, 'FP': 2, 'FN': 18} match
+lab {'TP': 95, 'FP': 30, 'FN': 37} {'TP': 95, 'FP': 30, 'FN': 37} match
+patient_instructions {'TP': 924, 'FP': 142, 'FN': 229} {'TP': 924, 'FP': 142, 'FN': 229} match
+other {'TP': 19, 'FP': 34, 'FN': 60} {'TP': 19, 'FP': 34, 'FN': 60} match
+ALL MATCH
+micro P / R / F1: 0.8175675675675675 0.7773019271948608 0.796926454445664
+labels with undefined F1: 0 | macro F1 (mean of per-label F1): 0.6622089747916792
+notes: 100 | rows written: 1986 of 15591
+=== treatB_1341_test ===
+exact	Pivot	Medication			166.0	120.0	1627.0	73.0	0.5804195804195804	0.694560669456067	0.6323809523809524
+ETUDE attribute rows found: ['Appointment', 'Imaging', 'Lab', 'Medication', 'Other', 'Patient_Instructions', 'Procedure']
+imaging {'TP': 15, 'FP': 2, 'FN': 22} {'TP': 15, 'FP': 2, 'FN': 22} match
+appointment {'TP': 579, 'FP': 67, 'FN': 81} {'TP': 579, 'FP': 67, 'FN': 81} match
+medication {'TP': 166, 'FP': 120, 'FN': 73} {'TP': 166, 'FP': 120, 'FN': 73} match
+procedure {'TP': 18, 'FP': 15, 'FN': 17} {'TP': 18, 'FP': 15, 'FN': 17} match
+lab {'TP': 102, 'FP': 32, 'FN': 30} {'TP': 102, 'FP': 32, 'FN': 30} match
+patient_instructions {'TP': 940, 'FP': 156, 'FN': 213} {'TP': 940, 'FP': 156, 'FN': 213} match
+other {'TP': 20, 'FP': 26, 'FN': 59} {'TP': 20, 'FP': 26, 'FN': 59} match
+ALL MATCH
+micro P / R / F1: 0.8148804251550045 0.7880085653104925 0.80121924667973
+labels with undefined F1: 0 | macro F1 (mean of per-label F1): 0.6466956457906056

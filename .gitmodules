@@ -1,0 +1,12 @@
+[submodule "clip"]
+	path = external/clip
+	url = https://github.com/asappresearch/clip
+[submodule "etude-engine"]
+	path = external/etude-engine
+	url = https://github.com/MUSC-TBIC/etude-engine
+[submodule "external/clip"]
+	path = external/clip
+	url = https://github.com/asappresearch/clip
+[submodule "external/etude-engine"]
+	path = external/etude-engine
+	url = https://github.com/MUSC-TBIC/etude-engine

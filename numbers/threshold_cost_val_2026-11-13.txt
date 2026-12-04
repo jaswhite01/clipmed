@@ -1,0 +1,16 @@
+# model: clip_dnote (released) | predictions: ~/results/clip_val_dnote/val_predictions.csv
+rows 15249, gold Medication 331, operating threshold 0.24 (prediction = prob > threshold)
+
+BAND (prob)           gold positives (current misses)   gold negatives (would become FP)
+[0.00, 0.06)           59        14637
+[0.06, 0.12)           21           89
+[0.12, 0.18)            7           58
+[0.18, 0.24)           16           35
+
+THRESHOLD   TP    FP    FN   precision recall  F1     (change in TP / FP vs operating)
+0.24         228    99   103   0.697     0.689   0.693   +0 / +0
+0.18         244   134    87   0.646     0.737   0.688   +16 / +35
+0.12         251   192    80   0.567     0.758   0.649   +23 / +93
+0.06         272   281    59   0.492     0.822   0.615   +44 / +182
+
+Validation numbers; for diagnosis only. Choosing a threshold on the test set is not allowed.

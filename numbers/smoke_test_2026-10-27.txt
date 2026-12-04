@@ -1,0 +1,32 @@
+== 1/6 ids file (one doc id per line, no header)
+== 2/6 baseline prediction (CPU)
+index gaps within notes: 0 | notes not starting at 0: 0
+ids: 2 | rows in split: 14 | missing sentence: 0 | rows the authors' loader keeps: 14
+  0%|          | 0/14 [00:00<?, ?it/s]  7%|▋         | 1/14 [00:00<00:04,  3.14it/s] 14%|█▍        | 2/14 [00:00<00:02,  4.15it/s] 21%|██▏       | 3/14 [00:00<00:02,  4.56it/s] 29%|██▊       | 4/14 [00:00<00:02,  4.62it/s] 36%|███▌      | 5/14 [00:01<00:01,  4.75it/s] 43%|████▎     | 6/14 [00:01<00:01,  4.92it/s] 50%|█████     | 7/14 [00:01<00:01,  4.99it/s] 57%|█████▋    | 8/14 [00:01<00:01,  5.11it/s] 64%|██████▍   | 9/14 [00:01<00:00,  5.43it/s] 71%|███████▏  | 10/14 [00:01<00:00,  5.67it/s] 79%|███████▊  | 11/14 [00:02<00:00,  5.82it/s] 86%|████████▌ | 12/14 [00:02<00:00,  5.92it/s] 93%|█████████▎| 13/14 [00:02<00:00,  6.02it/s]100%|██████████| 14/14 [00:02<00:00,  5.44it/s]huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+
+scored 14 rows | gold Medication positives: 3
+== 3/6 ETUDE export
+notes: 2 | rows written: 12 of 14
+== 4/6 ETUDE scoring
+== 5/6 ETUDE counts vs direct counts
+ETUDE attribute rows found: ['Appointment', 'Imaging', 'Lab', 'Medication', 'Other', 'Patient_Instructions', 'Procedure']
+imaging {'TP': 1, 'FP': 0, 'FN': 0} {'TP': 1, 'FP': 0, 'FN': 0} match
+appointment {'TP': 2, 'FP': 0, 'FN': 0} {'TP': 2, 'FP': 0, 'FN': 0} match
+medication {'TP': 1, 'FP': 0, 'FN': 2} {'TP': 1, 'FP': 0, 'FN': 2} match
+procedure {'TP': 1, 'FP': 0, 'FN': 0} {'TP': 1, 'FP': 0, 'FN': 0} match
+lab {'TP': 3, 'FP': 2, 'FN': 0} {'TP': 3, 'FP': 2, 'FN': 0} match
+patient_instructions {'TP': 1, 'FP': 3, 'FN': 0} {'TP': 1, 'FP': 3, 'FN': 0} match
+other {'TP': 0, 'FP': 0, 'FN': 2} {'TP': 0, 'FP': 0, 'FN': 2} match
+ALL MATCH
+micro P / R / F1: 0.6428571428571429 0.6923076923076923 0.6666666666666666
+labels with undefined F1: 1 | macro F1 (mean of per-label F1): 0.775
+== 6/6 labels followed through every step
+input rows 14, prediction rows 14
+link 1 OK: predictions gold_* columns equal the input csv labels
+link OK: reference XML has 12 sentences, attributes equal the gold labels
+link OK: system XML has 12 sentences, attributes equal the pred labels
+SMOKE CHECK OK
+SMOKE TEST PASSED

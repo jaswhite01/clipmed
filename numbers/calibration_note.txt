@@ -1,0 +1,3 @@
+Calibration sheet: 60 CLIP training sentences drawn by build_calib_sheet.py (30 with a gold Medication label, 30 non-Medication sentences matching a regex). 61 lines in the sheet including the header.
+2 rows left blank, 10 marked unsure, 48 scored against CLIP gold.
+TP 20, FP 6, FN 5, TN 17. Agreement 0.771, Cohen's kappa 0.540.

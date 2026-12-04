@@ -1,0 +1,11 @@
+ETUDE attribute rows found: ['Appointment', 'Imaging', 'Lab', 'Medication', 'Other', 'Patient_Instructions', 'Procedure']
+imaging {'TP': 1, 'FP': 0, 'FN': 0} {'TP': 1, 'FP': 0, 'FN': 0} match
+appointment {'TP': 2, 'FP': 0, 'FN': 0} {'TP': 2, 'FP': 0, 'FN': 0} match
+medication {'TP': 1, 'FP': 0, 'FN': 2} {'TP': 1, 'FP': 0, 'FN': 2} match
+procedure {'TP': 1, 'FP': 0, 'FN': 0} {'TP': 1, 'FP': 0, 'FN': 0} match
+lab {'TP': 3, 'FP': 2, 'FN': 0} {'TP': 3, 'FP': 2, 'FN': 0} match
+patient_instructions {'TP': 1, 'FP': 3, 'FN': 0} {'TP': 1, 'FP': 3, 'FN': 0} match
+other {'TP': 0, 'FP': 0, 'FN': 2} {'TP': 0, 'FP': 0, 'FN': 2} match
+ALL MATCH
+micro P / R / F1: 0.6428571428571429 0.6923076923076923 0.6666666666666666
+labels with undefined F1: 1 | macro F1 (mean of per-label F1): 0.775
